@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+
+<title>Spin Wheel Pro</title>
+
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🎡 Spin Wheel Pro</h1>
+
+    <div class="wheel-wrapper">
+
+        <div class="pointer"></div>
+
+        <canvas
+            id="wheel"
+            width="600"
+            height="600">
+        </canvas>
+
+    </div>
+
+    <button id="spinBtn">
+        🎡 PUTAR
+    </button>
+
+    <div class="grid-buttons">
+
+        <button id="saveBtn">
+            💾 Simpan
+        </button>
+
+        <button id="clearBtn">
+            🗑 Hapus
+        </button>
+
+        <button id="historyBtn">
+            📜 Riwayat
+        </button>
+
+        <button id="clearHistoryBtn">
+            🧹 Bersihkan
+        </button>
+
+    </div>
+
+    <div class="result-card">
+
+        <h2 id="result">
+            🎉 Hasil: -
+        </h2>
+
+    </div>
+
+    <details class="editor">
+
+        <summary>
+            ⚙ Edit Opsi
+        </summary>
+
+        <textarea id="optionInput"></textarea>
+
+    </details>
+
+</div>
+
+<div id="historyModal" class="modal">
+
+    <div class="modal-content">
+
+        <h2>📜 Riwayat</h2>
+
+        <ul id="historyList"></ul>
+
+        <button id="closeHistory">
+            Tutup
+        </button>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
